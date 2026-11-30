@@ -48,31 +48,6 @@
     "price_peak": 159.70700073242188,
     "trailing_stop_price": 158.429345
   },
-  "NZD/USD": {
-    "id": "NZD/USD_20261120210027",
-    "asset": "NZD/USD",
-    "trade_type": "swing",
-    "direction": "long",
-    "entry_price": 0.5466273427009583,
-    "entry_time": "2026-11-20T21:00:27.685509+00:00",
-    "stop_loss_pct": 0.008,
-    "take_profit_pct": 0.02624,
-    "size_usd": 5315.52,
-    "position_size_pct": 0.0538,
-    "confidence": 0.56,
-    "signals": [
-      "RSI oversold (17.2)",
-      "5d momentum -0.44%",
-      "BB oversold (pct_b=-0.11)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "187",
-    "status": "open",
-    "price_peak": 0.5486366152763367,
-    "trailing_stop_price": 0.544248
-  },
   "GBP/JPY": {
     "id": "GBP/JPY_20261124094317",
     "asset": "GBP/JPY",
@@ -94,7 +69,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "191",
-    "status": "open"
+    "status": "open",
+    "price_trough": 208.08700561523438,
+    "trailing_stop_price": 209.751702
   },
   "XLV": {
     "id": "XLV_20261124202143",
@@ -120,34 +97,8 @@
     "mode": "paper",
     "strategy_version": "191",
     "status": "open",
-    "price_trough": 183.67999267578125,
-    "trailing_stop_price": 184.848197
-  },
-  "BMY": {
-    "id": "BMY_20261124202143",
-    "asset": "BMY",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 61.790000915527344,
-    "entry_time": "2026-11-24T20:21:43.594066+00:00",
-    "stop_loss_pct": 0.00812,
-    "take_profit_pct": 0.01932,
-    "size_usd": 605.09,
-    "position_size_pct": 0.0061,
-    "confidence": 0.76,
-    "signals": [
-      "RSI overbought (81.8)",
-      "5d momentum +1.40%",
-      "1d momentum +5.54%",
-      "BB overbought (pct_b=0.91)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "191",
-    "status": "open",
-    "price_trough": 61.119998931884766,
-    "trailing_stop_price": 61.616293
+    "price_trough": 183.3000030517578,
+    "trailing_stop_price": 184.465791
   },
   "AUD/USD": {
     "id": "AUD/USD_20261125033559",
@@ -273,35 +224,8 @@
     "mode": "paper",
     "strategy_version": "192",
     "status": "open",
-    "price_trough": 1.3078904151916504,
-    "trailing_stop_price": 1.318354
-  },
-  "BTC-USD": {
-    "id": "BTC-USD_20261129182536",
-    "asset": "BTC-USD",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 60307.578125,
-    "entry_time": "2026-11-29T18:25:36.494093+00:00",
-    "stop_loss_pct": 0.00798,
-    "take_profit_pct": 0.0196,
-    "size_usd": 5899.57,
-    "position_size_pct": 0.0582,
-    "confidence": 0.91,
-    "signals": [
-      "RSI overbought (64.7)",
-      "5d momentum +1.14%",
-      "1d momentum +1.48%",
-      "BB overbought (pct_b=0.99)",
-      "Volume spike 2.6\u00d7"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "194",
-    "status": "open",
-    "price_trough": 59482.69140625,
-    "trailing_stop_price": 59957.363284
+    "price_trough": 1.3042571544647217,
+    "trailing_stop_price": 1.314691
   },
   "BNB-USD": {
     "id": "BNB-USD_20261129182536",
@@ -327,34 +251,8 @@
     "mode": "paper",
     "strategy_version": "194",
     "status": "open",
-    "price_trough": 552.4199829101562,
-    "trailing_stop_price": 556.231681
-  },
-  "DOGE-USD": {
-    "id": "DOGE-USD_20261129182536",
-    "asset": "DOGE-USD",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 0.0580499991774559,
-    "entry_time": "2026-11-29T18:25:36.499296+00:00",
-    "stop_loss_pct": 0.00965,
-    "take_profit_pct": 0.02297,
-    "size_usd": 4927.11,
-    "position_size_pct": 0.0486,
-    "confidence": 0.76,
-    "signals": [
-      "RSI overbought (70.8)",
-      "5d momentum +1.24%",
-      "1d momentum +2.93%",
-      "BB overbought (pct_b=0.93)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "194",
-    "status": "open",
-    "price_trough": 0.05728000029921532,
-    "trailing_stop_price": 0.057833
+    "price_trough": 550.8900146484375,
+    "trailing_stop_price": 554.691156
   },
   "SOL-USD": {
     "id": "SOL-USD_20261129182536",
@@ -404,7 +302,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "195",
-    "status": "open"
+    "status": "open",
+    "price_trough": 1.9721200466156006,
+    "trailing_stop_price": 1.976064
   },
   "EUR/AUD": {
     "id": "EUR/AUD_20261130085751",
@@ -427,30 +327,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "195",
-    "status": "open"
-  },
-  "USD/CHF": {
-    "id": "USD/CHF_20261130085751",
-    "asset": "USD/CHF",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 0.8391600251197815,
-    "entry_time": "2026-11-30T08:57:51.668689+00:00",
-    "stop_loss_pct": 0.002,
-    "take_profit_pct": 0.00462,
-    "size_usd": 4016.66,
-    "position_size_pct": 0.0397,
-    "confidence": 0.62,
-    "signals": [
-      "RSI overbought (74.6)",
-      "1d momentum +0.55%",
-      "BB overbought (pct_b=0.98)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "195",
-    "status": "open"
+    "status": "open",
+    "price_trough": 1.644279956817627,
+    "trailing_stop_price": 1.657434
   },
   "USD/SEK": {
     "id": "USD/SEK_20261130085751",
@@ -468,6 +347,31 @@
       "RSI overbought (67.5)",
       "1d momentum +0.89%",
       "BB overbought (pct_b=0.94)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "195",
+    "status": "open",
+    "price_trough": 10.282899856567383,
+    "trailing_stop_price": 10.303466
+  },
+  "XRP-USD": {
+    "id": "XRP-USD_20261130220327",
+    "asset": "XRP-USD",
+    "trade_type": "day",
+    "direction": "long",
+    "entry_price": 0.9337000250816345,
+    "entry_time": "2026-11-30T22:03:27.221140+00:00",
+    "stop_loss_pct": 0.00749,
+    "take_profit_pct": 0.01707,
+    "size_usd": 3631.72,
+    "position_size_pct": 0.0358,
+    "confidence": 0.56,
+    "signals": [
+      "RSI oversold (44.9)",
+      "5d momentum +0.53%",
+      "1d momentum +0.56%"
     ],
     "news_sentiment": 0.0,
     "news_headlines": [],
