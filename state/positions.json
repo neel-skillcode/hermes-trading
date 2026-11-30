@@ -73,31 +73,6 @@
     "price_peak": 0.5486366152763367,
     "trailing_stop_price": 0.544248
   },
-  "USD/SEK": {
-    "id": "USD/SEK_20261123121911",
-    "asset": "USD/SEK",
-    "trade_type": "swing",
-    "direction": "short",
-    "entry_price": 10.24435043334961,
-    "entry_time": "2026-11-23T12:19:11.180545+00:00",
-    "stop_loss_pct": 0.008,
-    "take_profit_pct": 0.02624,
-    "size_usd": 5348.96,
-    "position_size_pct": 0.0538,
-    "confidence": 0.56,
-    "signals": [
-      "RSI overbought (63.0)",
-      "5d momentum +0.39%",
-      "BB overbought (pct_b=0.97)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "190",
-    "status": "open",
-    "price_trough": 10.193070411682129,
-    "trailing_stop_price": 10.274615
-  },
   "GBP/JPY": {
     "id": "GBP/JPY_20261124094317",
     "asset": "GBP/JPY",
@@ -298,8 +273,8 @@
     "mode": "paper",
     "strategy_version": "192",
     "status": "open",
-    "price_trough": 1.3088492155075073,
-    "trailing_stop_price": 1.31932
+    "price_trough": 1.3078904151916504,
+    "trailing_stop_price": 1.318354
   },
   "BTC-USD": {
     "id": "BTC-USD_20261129182536",
@@ -325,8 +300,8 @@
     "mode": "paper",
     "strategy_version": "194",
     "status": "open",
-    "price_trough": 59978.3515625,
-    "trailing_stop_price": 60456.978808
+    "price_trough": 59482.69140625,
+    "trailing_stop_price": 59957.363284
   },
   "BNB-USD": {
     "id": "BNB-USD_20261129182536",
@@ -352,8 +327,8 @@
     "mode": "paper",
     "strategy_version": "194",
     "status": "open",
-    "price_trough": 554.4400024414062,
-    "trailing_stop_price": 558.265638
+    "price_trough": 552.4199829101562,
+    "trailing_stop_price": 556.231681
   },
   "DOGE-USD": {
     "id": "DOGE-USD_20261129182536",
@@ -407,22 +382,92 @@
     "price_trough": 71.30999755859375,
     "trailing_stop_price": 71.986729
   },
-  "USD/NOK": {
-    "id": "USD/NOK_20261130003622",
-    "asset": "USD/NOK",
+  "GBP/AUD": {
+    "id": "GBP/AUD_20261130085751",
+    "asset": "GBP/AUD",
     "trade_type": "day",
     "direction": "short",
-    "entry_price": 9.817569732666016,
-    "entry_time": "2026-11-30T00:36:22.989826+00:00",
+    "entry_price": 1.9751700162887573,
+    "entry_time": "2026-11-30T08:57:51.666811+00:00",
+    "stop_loss_pct": 0.002,
+    "take_profit_pct": 0.00476,
+    "size_usd": 4923.65,
+    "position_size_pct": 0.0486,
+    "confidence": 0.76,
+    "signals": [
+      "RSI overbought (68.2)",
+      "5d momentum +0.31%",
+      "1d momentum +0.49%",
+      "BB overbought (pct_b=1.24)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "195",
+    "status": "open"
+  },
+  "EUR/AUD": {
+    "id": "EUR/AUD_20261130085751",
+    "asset": "EUR/AUD",
+    "trade_type": "swing",
+    "direction": "short",
+    "entry_price": 1.6487900018692017,
+    "entry_time": "2026-11-30T08:57:51.668054+00:00",
+    "stop_loss_pct": 0.008,
+    "take_profit_pct": 0.02624,
+    "size_usd": 5441.93,
+    "position_size_pct": 0.0538,
+    "confidence": 0.56,
+    "signals": [
+      "RSI overbought (65.7)",
+      "5d momentum +0.34%",
+      "BB overbought (pct_b=1.17)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "195",
+    "status": "open"
+  },
+  "USD/CHF": {
+    "id": "USD/CHF_20261130085751",
+    "asset": "USD/CHF",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 0.8391600251197815,
+    "entry_time": "2026-11-30T08:57:51.668689+00:00",
     "stop_loss_pct": 0.002,
     "take_profit_pct": 0.00462,
-    "size_usd": 4018.04,
+    "size_usd": 4016.66,
     "position_size_pct": 0.0397,
     "confidence": 0.62,
     "signals": [
-      "RSI overbought (85.0)",
-      "1d momentum +0.74%",
-      "BB overbought (pct_b=0.87)"
+      "RSI overbought (74.6)",
+      "1d momentum +0.55%",
+      "BB overbought (pct_b=0.98)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "195",
+    "status": "open"
+  },
+  "USD/SEK": {
+    "id": "USD/SEK_20261130085751",
+    "asset": "USD/SEK",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 10.294210433959961,
+    "entry_time": "2026-11-30T08:57:51.669339+00:00",
+    "stop_loss_pct": 0.002,
+    "take_profit_pct": 0.00462,
+    "size_usd": 3493.09,
+    "position_size_pct": 0.0345,
+    "confidence": 0.62,
+    "signals": [
+      "RSI overbought (67.5)",
+      "1d momentum +0.89%",
+      "BB overbought (pct_b=0.94)"
     ],
     "news_sentiment": 0.0,
     "news_headlines": [],
