@@ -351,29 +351,6 @@
     "strategy_version": "197",
     "status": "open"
   },
-  "BTC-USD": {
-    "id": "BTC-USD_20261205211914",
-    "asset": "BTC-USD",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 43402.73046875,
-    "entry_time": "2026-12-05T21:19:14.609357+00:00",
-    "stop_loss_pct": 0.015,
-    "take_profit_pct": 0.03427,
-    "size_usd": 3740.07,
-    "position_size_pct": 0.0365,
-    "confidence": 0.57,
-    "signals": [
-      "RSI oversold (43.2)",
-      "1d momentum -9.52%",
-      "Volume spike 2.5\u00d7"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "198",
-    "status": "open"
-  },
   "SOL-USD": {
     "id": "SOL-USD_20261206022659",
     "asset": "SOL-USD",
@@ -391,29 +368,6 @@
       "5d momentum +3.53%",
       "1d momentum +5.38%",
       "BB overbought (pct_b=1.02)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "199",
-    "status": "open"
-  },
-  "ETH-USD": {
-    "id": "ETH-USD_20261206022659",
-    "asset": "ETH-USD",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 1361.3599853515625,
-    "entry_time": "2026-12-06T02:26:59.961175+00:00",
-    "stop_loss_pct": 0.015,
-    "take_profit_pct": 0.0342,
-    "size_usd": 3664.71,
-    "position_size_pct": 0.0358,
-    "confidence": 0.56,
-    "signals": [
-      "RSI overbought (66.0)",
-      "5d momentum +1.73%",
-      "1d momentum -1.75%"
     ],
     "news_sentiment": 0.0,
     "news_headlines": [],
@@ -442,7 +396,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "199",
-    "status": "open"
+    "status": "open",
+    "price_peak": 5.498000144958496,
+    "trailing_stop_price": 5.41553
   },
   "BNB-USD": {
     "id": "BNB-USD_20261206022659",
@@ -460,6 +416,58 @@
       "RSI overbought (66.1)",
       "5d momentum +1.47%",
       "1d momentum +1.36%"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "199",
+    "status": "open",
+    "price_peak": 442.0799865722656,
+    "trailing_stop_price": 435.448787
+  },
+  "BTC-USD": {
+    "id": "BTC-USD_20261206104201",
+    "asset": "BTC-USD",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 44733.6484375,
+    "entry_time": "2026-12-06T10:42:01.964828+00:00",
+    "stop_loss_pct": 0.01432,
+    "take_profit_pct": 0.03517,
+    "size_usd": 5940.99,
+    "position_size_pct": 0.0582,
+    "confidence": 0.91,
+    "signals": [
+      "RSI overbought (68.6)",
+      "5d momentum +1.84%",
+      "1d momentum +1.55%",
+      "BB overbought (pct_b=0.97)",
+      "Volume spike 3.5\u00d7"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "199",
+    "status": "open"
+  },
+  "ETH-USD": {
+    "id": "ETH-USD_20261206104201",
+    "asset": "ETH-USD",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 1408.9100341796875,
+    "entry_time": "2026-12-06T10:42:01.965830+00:00",
+    "stop_loss_pct": 0.01457,
+    "take_profit_pct": 0.03576,
+    "size_usd": 1366.55,
+    "position_size_pct": 0.0134,
+    "confidence": 0.91,
+    "signals": [
+      "RSI overbought (81.8)",
+      "5d momentum +1.57%",
+      "1d momentum +0.83%",
+      "BB overbought (pct_b=0.86)",
+      "Volume spike 4.0\u00d7"
     ],
     "news_sentiment": 0.0,
     "news_headlines": [],
