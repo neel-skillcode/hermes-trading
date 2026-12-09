@@ -45,8 +45,8 @@
     "mode": "paper",
     "strategy_version": "186",
     "status": "open",
-    "price_peak": 160.93499755859375,
-    "trailing_stop_price": 159.647518
+    "price_peak": 160.93800354003906,
+    "trailing_stop_price": 159.6505
   },
   "GBP/JPY": {
     "id": "GBP/JPY_20261124094317",
@@ -171,8 +171,8 @@
     "mode": "paper",
     "strategy_version": "200",
     "status": "open",
-    "price_trough": 0.7922999858856201,
-    "trailing_stop_price": 0.801372
+    "price_trough": 0.788100004196167,
+    "trailing_stop_price": 0.797124
   },
   "BTC-USD": {
     "id": "BTC-USD_20261207090152",
@@ -197,8 +197,8 @@
     "mode": "paper",
     "strategy_version": "200",
     "status": "open",
-    "price_trough": 47555.96875,
-    "trailing_stop_price": 48100.484592
+    "price_trough": 47340.53125,
+    "trailing_stop_price": 47882.580333
   },
   "USD/NOK": {
     "id": "USD/NOK_20261207090152",
@@ -274,29 +274,6 @@
     "price_peak": 5.7179999351501465,
     "trailing_stop_price": 5.562813
   },
-  "DOGE-USD": {
-    "id": "DOGE-USD_20261207224402",
-    "asset": "DOGE-USD",
-    "trade_type": "day",
-    "direction": "long",
-    "entry_price": 0.04910999909043312,
-    "entry_time": "2026-12-07T22:44:02.092699+00:00",
-    "stop_loss_pct": 0.01005,
-    "take_profit_pct": 0.02292,
-    "size_usd": 3649.01,
-    "position_size_pct": 0.0358,
-    "confidence": 0.56,
-    "signals": [
-      "RSI oversold (28.2)",
-      "5d momentum +0.61%",
-      "1d momentum +1.38%"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "200",
-    "status": "open"
-  },
   "BNB-USD": {
     "id": "BNB-USD_20261207224402",
     "asset": "BNB-USD",
@@ -319,8 +296,8 @@
     "mode": "paper",
     "strategy_version": "200",
     "status": "open",
-    "price_trough": 446.3599853515625,
-    "trailing_stop_price": 450.488815
+    "price_trough": 444.1700134277344,
+    "trailing_stop_price": 448.278586
   },
   "EUR/CHF": {
     "id": "EUR/CHF_20261208075347",
@@ -367,7 +344,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "201",
-    "status": "open"
+    "status": "open",
+    "price_peak": 15.40999984741211,
+    "trailing_stop_price": 15.17885
   },
   "RBLX": {
     "id": "RBLX_20261208195246",
@@ -391,7 +370,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "201",
-    "status": "open"
+    "status": "open",
+    "price_trough": 68.43000030517578,
+    "trailing_stop_price": 69.45645
   },
   "ARM": {
     "id": "ARM_20261208195246",
@@ -433,6 +414,52 @@
       "RSI oversold (25.9)",
       "MACD crossover",
       "1d momentum -6.41%"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "201",
+    "status": "open"
+  },
+  "ETH-USD": {
+    "id": "ETH-USD_20261209042314",
+    "asset": "ETH-USD",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 1417.469970703125,
+    "entry_time": "2026-12-09T04:23:14.322074+00:00",
+    "stop_loss_pct": 0.00744,
+    "take_profit_pct": 0.01671,
+    "size_usd": 3186.83,
+    "position_size_pct": 0.0314,
+    "confidence": 0.49,
+    "signals": [
+      "5d momentum -0.75%",
+      "1d momentum -1.85%",
+      "Volume spike 4.8\u00d7"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "201",
+    "status": "open"
+  },
+  "CAD/JPY": {
+    "id": "CAD/JPY_20261209042314",
+    "asset": "CAD/JPY",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 112.99500274658203,
+    "entry_time": "2026-12-09T04:23:14.323143+00:00",
+    "stop_loss_pct": 0.002,
+    "take_profit_pct": 0.00462,
+    "size_usd": 436.32,
+    "position_size_pct": 0.0043,
+    "confidence": 0.62,
+    "signals": [
+      "RSI overbought (80.3)",
+      "1d momentum +0.42%",
+      "BB overbought (pct_b=0.95)"
     ],
     "news_sentiment": 0.0,
     "news_headlines": [],
