@@ -45,8 +45,8 @@
     "mode": "paper",
     "strategy_version": "186",
     "status": "open",
-    "price_peak": 161.4669952392578,
-    "trailing_stop_price": 160.175259
+    "price_peak": 161.55999755859375,
+    "trailing_stop_price": 160.267518
   },
   "GBP/USD": {
     "id": "GBP/USD_20261126140540",
@@ -70,8 +70,8 @@
     "mode": "paper",
     "strategy_version": "192",
     "status": "open",
-    "price_trough": 1.2909555435180664,
-    "trailing_stop_price": 1.301283
+    "price_trough": 1.2907721996307373,
+    "trailing_stop_price": 1.301098
   },
   "EUR/USD": {
     "id": "EUR/USD_20261201104307",
@@ -95,8 +95,8 @@
     "mode": "paper",
     "strategy_version": "195",
     "status": "open",
-    "price_trough": 1.0773539543151855,
-    "trailing_stop_price": 1.085973
+    "price_trough": 1.0761945247650146,
+    "trailing_stop_price": 1.084804
   },
   "USD/CAD": {
     "id": "USD/CAD_20261204155619",
@@ -196,7 +196,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "202",
-    "status": "open"
+    "status": "open",
+    "price_peak": 47482.890625,
+    "trailing_stop_price": 46975.773353
   },
   "ETH-USD": {
     "id": "ETH-USD_20261211003542",
@@ -221,7 +223,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "202",
-    "status": "open"
+    "status": "open",
+    "price_peak": 1458.9000244140625,
+    "trailing_stop_price": 1443.727464
   },
   "DOGE-USD": {
     "id": "DOGE-USD_20261211003542",
@@ -245,59 +249,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "202",
-    "status": "open"
-  },
-  "AUD/JPY": {
-    "id": "AUD/JPY_20261211003542",
-    "asset": "AUD/JPY",
-    "trade_type": "day",
-    "direction": "long",
-    "entry_price": 104.80699920654297,
-    "entry_time": "2026-12-11T00:35:42.260590+00:00",
-    "stop_loss_pct": 0.00205,
-    "take_profit_pct": 0.00488,
-    "size_usd": 4894.76,
-    "position_size_pct": 0.0486,
-    "confidence": 0.76,
-    "signals": [
-      "RSI oversold (7.6)",
-      "5d momentum -0.37%",
-      "1d momentum -1.27%",
-      "BB oversold (pct_b=0.07)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "202",
     "status": "open",
-    "price_peak": 105.11000061035156,
-    "trailing_stop_price": 104.894525
-  },
-  "AVAX-USD": {
-    "id": "AVAX-USD_20261211003542",
-    "asset": "AVAX-USD",
-    "trade_type": "day",
-    "direction": "long",
-    "entry_price": 5.5960001945495605,
-    "entry_time": "2026-12-11T00:35:42.261603+00:00",
-    "stop_loss_pct": 0.01015,
-    "take_profit_pct": 0.02416,
-    "size_usd": 4894.76,
-    "position_size_pct": 0.0486,
-    "confidence": 0.76,
-    "signals": [
-      "RSI oversold (35.2)",
-      "5d momentum -2.12%",
-      "1d momentum -2.18%",
-      "BB oversold (pct_b=0.08)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "202",
-    "status": "open",
-    "price_peak": 5.624000072479248,
-    "trailing_stop_price": 5.566916
+    "price_peak": 0.047609999775886536,
+    "trailing_stop_price": 0.047115
   },
   "EUR/AUD": {
     "id": "EUR/AUD_20261211003542",
@@ -321,8 +275,8 @@
     "mode": "paper",
     "strategy_version": "202",
     "status": "open",
-    "price_trough": 1.6544699668884277,
-    "trailing_stop_price": 1.657779
+    "price_trough": 1.6521999835968018,
+    "trailing_stop_price": 1.655504
   },
   "USO": {
     "id": "USO_20261211154335",
@@ -346,7 +300,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "203",
-    "status": "open"
+    "status": "open",
+    "price_peak": 128.8699951171875,
+    "trailing_stop_price": 127.429229
   },
   "CVX": {
     "id": "CVX_20261211154335",
@@ -394,7 +350,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "203",
-    "status": "open"
+    "status": "open",
+    "price_peak": 50.11000061035156,
+    "trailing_stop_price": 49.564303
   },
   "BNB-USD": {
     "id": "BNB-USD_20261211154335",
@@ -435,6 +393,77 @@
       "RSI overbought (68.0)",
       "5d momentum +1.53%",
       "BB overbought (pct_b=1.16)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "203",
+    "status": "open",
+    "price_trough": 283.7799987792969,
+    "trailing_stop_price": 287.602515
+  },
+  "AVAX-USD": {
+    "id": "AVAX-USD_20261212075205",
+    "asset": "AVAX-USD",
+    "trade_type": "day",
+    "direction": "long",
+    "entry_price": 5.841000080108643,
+    "entry_time": "2026-12-12T07:52:05.869025+00:00",
+    "stop_loss_pct": 0.00874,
+    "take_profit_pct": 0.01992,
+    "size_usd": 3605.93,
+    "position_size_pct": 0.0358,
+    "confidence": 0.56,
+    "signals": [
+      "RSI overbought (64.7)",
+      "5d momentum +1.72%",
+      "1d momentum +5.41%"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "203",
+    "status": "open"
+  },
+  "USD/MXN": {
+    "id": "USD/MXN_20261212075205",
+    "asset": "USD/MXN",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 19.812999725341797,
+    "entry_time": "2026-12-12T07:52:05.871434+00:00",
+    "stop_loss_pct": 0.0025,
+    "take_profit_pct": 0.00569,
+    "size_usd": 3605.93,
+    "position_size_pct": 0.0358,
+    "confidence": 0.56,
+    "signals": [
+      "RSI oversold (31.8)",
+      "5d momentum -0.30%",
+      "1d momentum -0.83%"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "203",
+    "status": "open"
+  },
+  "SOL-USD": {
+    "id": "SOL-USD_20261212075205",
+    "asset": "SOL-USD",
+    "trade_type": "day",
+    "direction": "long",
+    "entry_price": 57.84000015258789,
+    "entry_time": "2026-12-12T07:52:05.872524+00:00",
+    "stop_loss_pct": 0.00635,
+    "take_profit_pct": 0.01447,
+    "size_usd": 2665.65,
+    "position_size_pct": 0.0265,
+    "confidence": 0.56,
+    "signals": [
+      "RSI overbought (65.2)",
+      "5d momentum +0.59%",
+      "1d momentum +2.15%"
     ],
     "news_sentiment": 0.0,
     "news_headlines": [],
