@@ -70,8 +70,8 @@
     "mode": "paper",
     "strategy_version": "192",
     "status": "open",
-    "price_trough": 1.2828078269958496,
-    "trailing_stop_price": 1.29307
+    "price_trough": 1.2815090417861938,
+    "trailing_stop_price": 1.291761
   },
   "EUR/USD": {
     "id": "EUR/USD_20261201104307",
@@ -120,8 +120,8 @@
     "mode": "paper",
     "strategy_version": "197",
     "status": "open",
-    "price_peak": 1.4438300132751465,
-    "trailing_stop_price": 1.432279
+    "price_peak": 1.4445699453353882,
+    "trailing_stop_price": 1.433013
   },
   "USD/NOK": {
     "id": "USD/NOK_20261207090152",
@@ -145,83 +145,8 @@
     "mode": "paper",
     "strategy_version": "200",
     "status": "open",
-    "price_peak": 10.097769737243652,
-    "trailing_stop_price": 10.016988
-  },
-  "USO": {
-    "id": "USO_20261211154335",
-    "asset": "USO",
-    "trade_type": "day",
-    "direction": "long",
-    "entry_price": 128.1999969482422,
-    "entry_time": "2026-12-11T15:43:35.547627+00:00",
-    "stop_loss_pct": 0.01118,
-    "take_profit_pct": 0.02662,
-    "size_usd": 4883.07,
-    "position_size_pct": 0.0486,
-    "confidence": 0.76,
-    "signals": [
-      "RSI oversold (16.2)",
-      "5d momentum -6.36%",
-      "1d momentum -5.51%",
-      "BB oversold (pct_b=-0.23)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "203",
-    "status": "open",
-    "price_peak": 130.110107421875,
-    "trailing_stop_price": 128.655476
-  },
-  "USD/MXN": {
-    "id": "USD/MXN_20261213100804",
-    "asset": "USD/MXN",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 19.812999725341797,
-    "entry_time": "2026-12-13T10:08:04.221137+00:00",
-    "stop_loss_pct": 0.0025,
-    "take_profit_pct": 0.00569,
-    "size_usd": 3606.3,
-    "position_size_pct": 0.0358,
-    "confidence": 0.56,
-    "signals": [
-      "RSI oversold (31.8)",
-      "5d momentum -0.30%",
-      "1d momentum -0.83%"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "204",
-    "status": "open",
-    "price_trough": 19.761199951171875,
-    "trailing_stop_price": 19.810603
-  },
-  "DOGE-USD": {
-    "id": "DOGE-USD_20261215125408",
-    "asset": "DOGE-USD",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 0.045740000903606415,
-    "entry_time": "2026-12-15T12:54:08.130282+00:00",
-    "stop_loss_pct": 0.00913,
-    "take_profit_pct": 0.02164,
-    "size_usd": 4735.26,
-    "position_size_pct": 0.0474,
-    "confidence": 0.74,
-    "signals": [
-      "MACD crossover",
-      "5d momentum +3.02%",
-      "1d momentum -3.60%",
-      "Volume spike 1.6\u00d7"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "204",
-    "status": "open"
+    "price_peak": 10.116250038146973,
+    "trailing_stop_price": 10.03532
   },
   "USD/SEK": {
     "id": "USD/SEK_20261215125408",
@@ -245,7 +170,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "204",
-    "status": "open"
+    "status": "open",
+    "price_trough": 10.558850288391113,
+    "trailing_stop_price": 10.643321
   },
   "ETH-USD": {
     "id": "ETH-USD_20261215125408",
@@ -264,53 +191,6 @@
       "5d momentum +2.89%",
       "1d momentum -3.18%",
       "Volume spike 3.9\u00d7"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "204",
-    "status": "open"
-  },
-  "XRP-USD": {
-    "id": "XRP-USD_20261215125408",
-    "asset": "XRP-USD",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 0.756600022315979,
-    "entry_time": "2026-12-15T12:54:08.132757+00:00",
-    "stop_loss_pct": 0.00673,
-    "take_profit_pct": 0.01584,
-    "size_usd": 4543.29,
-    "position_size_pct": 0.0454,
-    "confidence": 0.71,
-    "signals": [
-      "RSI overbought (66.0)",
-      "5d momentum +2.78%",
-      "1d momentum -2.36%",
-      "Volume spike 1.8\u00d7"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "204",
-    "status": "open"
-  },
-  "BTC-USD": {
-    "id": "BTC-USD_20261215125408",
-    "asset": "BTC-USD",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 45810.9296875,
-    "entry_time": "2026-12-15T12:54:08.133329+00:00",
-    "stop_loss_pct": 0.00957,
-    "take_profit_pct": 0.0215,
-    "size_usd": 3135.51,
-    "position_size_pct": 0.0314,
-    "confidence": 0.49,
-    "signals": [
-      "5d momentum +3.89%",
-      "1d momentum -2.10%",
-      "Volume spike 2.2\u00d7"
     ],
     "news_sentiment": 0.0,
     "news_headlines": [],
@@ -339,7 +219,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "204",
-    "status": "open"
+    "status": "open",
+    "price_trough": 55.619998931884766,
+    "trailing_stop_price": 56.086095
   },
   "AVAX-USD": {
     "id": "AVAX-USD_20261215125408",
@@ -362,6 +244,29 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "204",
+    "status": "open"
+  },
+  "AUD/USD": {
+    "id": "AUD/USD_20261216061250",
+    "asset": "AUD/USD",
+    "trade_type": "day",
+    "direction": "long",
+    "entry_price": 0.6417661309242249,
+    "entry_time": "2026-12-16T06:12:50.972935+00:00",
+    "stop_loss_pct": 0.002,
+    "take_profit_pct": 0.00462,
+    "size_usd": 3977.14,
+    "position_size_pct": 0.0397,
+    "confidence": 0.62,
+    "signals": [
+      "RSI oversold (25.0)",
+      "1d momentum -0.57%",
+      "BB oversold (pct_b=-0.01)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "205",
     "status": "open"
   }
 }
