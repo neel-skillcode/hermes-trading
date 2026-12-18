@@ -369,29 +369,6 @@
     "price_trough": 194.8000030517578,
     "trailing_stop_price": 197.410323
   },
-  "SOL-USD": {
-    "id": "SOL-USD_20261217235642",
-    "asset": "SOL-USD",
-    "trade_type": "day",
-    "direction": "long",
-    "entry_price": 55.95000076293945,
-    "entry_time": "2026-12-17T23:56:42.762272+00:00",
-    "stop_loss_pct": 0.01093,
-    "take_profit_pct": 0.02455,
-    "size_usd": 3243.59,
-    "position_size_pct": 0.0314,
-    "confidence": 0.49,
-    "signals": [
-      "5d momentum -3.30%",
-      "1d momentum +3.32%",
-      "Volume spike 3.6\u00d7"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "207",
-    "status": "open"
-  },
   "DOGE-USD": {
     "id": "DOGE-USD_20261217235642",
     "asset": "DOGE-USD",
@@ -413,7 +390,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "207",
-    "status": "open"
+    "status": "open",
+    "price_peak": 0.0456399992108345,
+    "trailing_stop_price": 0.045131
   },
   "ETH-USD": {
     "id": "ETH-USD_20261217235642",
@@ -483,6 +462,30 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "207",
+    "status": "open"
+  },
+  "SOL-USD": {
+    "id": "SOL-USD_20261218101349",
+    "asset": "SOL-USD",
+    "trade_type": "day",
+    "direction": "long",
+    "entry_price": 54.849998474121094,
+    "entry_time": "2026-12-18T10:13:49.624943+00:00",
+    "stop_loss_pct": 0.00962,
+    "take_profit_pct": 0.0229,
+    "size_usd": 3880.69,
+    "position_size_pct": 0.0375,
+    "confidence": 0.76,
+    "signals": [
+      "RSI oversold (16.6)",
+      "5d momentum -1.42%",
+      "1d momentum -3.37%",
+      "BB oversold (pct_b=0.15)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "208",
     "status": "open"
   }
 }
