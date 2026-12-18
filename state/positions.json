@@ -70,8 +70,8 @@
     "mode": "paper",
     "strategy_version": "195",
     "status": "open",
-    "price_trough": 1.067463755607605,
-    "trailing_stop_price": 1.076003
+    "price_trough": 1.067121982574463,
+    "trailing_stop_price": 1.075659
   },
   "USD/CAD": {
     "id": "USD/CAD_20261204155619",
@@ -120,8 +120,8 @@
     "mode": "paper",
     "strategy_version": "206",
     "status": "open",
-    "price_trough": 1.5398399829864502,
-    "trailing_stop_price": 1.552159
+    "price_trough": 1.5379799604415894,
+    "trailing_stop_price": 1.550284
   },
   "USD/MXN": {
     "id": "USD/MXN_20261217101559",
@@ -170,8 +170,8 @@
     "mode": "paper",
     "strategy_version": "206",
     "status": "open",
-    "price_peak": 0.8692299723625183,
-    "trailing_stop_price": 0.862276
+    "price_peak": 0.8692799806594849,
+    "trailing_stop_price": 0.862326
   },
   "USD/SEK": {
     "id": "USD/SEK_20261217101559",
@@ -242,33 +242,8 @@
     "mode": "paper",
     "strategy_version": "207",
     "status": "open",
-    "price_peak": 45590.2109375,
-    "trailing_stop_price": 45056.80547
-  },
-  "AVAX-USD": {
-    "id": "AVAX-USD_20261217235642",
-    "asset": "AVAX-USD",
-    "trade_type": "day",
-    "direction": "long",
-    "entry_price": 5.9019999504089355,
-    "entry_time": "2026-12-17T23:56:42.766526+00:00",
-    "stop_loss_pct": 0.00838,
-    "take_profit_pct": 0.01882,
-    "size_usd": 3243.59,
-    "position_size_pct": 0.0314,
-    "confidence": 0.49,
-    "signals": [
-      "5d momentum -2.49%",
-      "1d momentum +3.93%",
-      "Volume spike 2.3\u00d7"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "207",
-    "status": "open",
-    "price_peak": 6.00600004196167,
-    "trailing_stop_price": 5.95567
+    "price_peak": 45780.76953125,
+    "trailing_stop_price": 45245.134528
   },
   "PLTR": {
     "id": "PLTR_20261218161550",
@@ -323,30 +298,6 @@
     "price_trough": 2.684999942779541,
     "trailing_stop_price": 2.725275
   },
-  "LCID": {
-    "id": "LCID_20261218161550",
-    "asset": "LCID",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 3.071199893951416,
-    "entry_time": "2026-12-18T16:15:50.525143+00:00",
-    "stop_loss_pct": 0.015,
-    "take_profit_pct": 0.0357,
-    "size_usd": 4992.79,
-    "position_size_pct": 0.0486,
-    "confidence": 0.76,
-    "signals": [
-      "RSI overbought (89.5)",
-      "5d momentum +8.39%",
-      "1d momentum +10.08%",
-      "BB overbought (pct_b=1.00)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "208",
-    "status": "open"
-  },
   "QQQ": {
     "id": "QQQ_20261218161550",
     "asset": "QQQ",
@@ -365,30 +316,6 @@
       "1d momentum +5.86%",
       "BB overbought (pct_b=0.89)",
       "Volume spike 17.0\u00d7"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "208",
-    "status": "open"
-  },
-  "NKE": {
-    "id": "NKE_20261218161550",
-    "asset": "NKE",
-    "trade_type": "day",
-    "direction": "long",
-    "entry_price": 32.404998779296875,
-    "entry_time": "2026-12-18T16:15:50.527055+00:00",
-    "stop_loss_pct": 0.01476,
-    "take_profit_pct": 0.03513,
-    "size_usd": 2432.58,
-    "position_size_pct": 0.0237,
-    "confidence": 0.76,
-    "signals": [
-      "RSI oversold (34.2)",
-      "5d momentum -5.00%",
-      "1d momentum -6.41%",
-      "BB oversold (pct_b=-0.19)"
     ],
     "news_sentiment": 0.0,
     "news_headlines": [],
@@ -442,7 +369,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "208",
-    "status": "open"
+    "status": "open",
+    "price_peak": 3.25,
+    "trailing_stop_price": 3.20125
   },
   "IONQ": {
     "id": "IONQ_20261218203434",
@@ -465,7 +394,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "208",
-    "status": "open"
+    "status": "open",
+    "price_peak": 36.720001220703125,
+    "trailing_stop_price": 36.169201
   },
   "SMCI": {
     "id": "SMCI_20261218203434",
@@ -488,6 +419,80 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "208",
+    "status": "open",
+    "price_peak": 26.059999465942383,
+    "trailing_stop_price": 25.729819
+  },
+  "ETH-USD": {
+    "id": "ETH-USD_20261218235221",
+    "asset": "ETH-USD",
+    "trade_type": "day",
+    "direction": "long",
+    "entry_price": 1516.56005859375,
+    "entry_time": "2026-12-18T23:52:21.886560+00:00",
+    "stop_loss_pct": 0.01324,
+    "take_profit_pct": 0.03117,
+    "size_usd": 4663.34,
+    "position_size_pct": 0.0454,
+    "confidence": 0.71,
+    "signals": [
+      "RSI overbought (79.2)",
+      "5d momentum +1.11%",
+      "1d momentum +5.65%",
+      "Volume spike 4.8\u00d7"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "209",
+    "status": "open"
+  },
+  "DOGE-USD": {
+    "id": "DOGE-USD_20261218235221",
+    "asset": "DOGE-USD",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 0.048009999096393585,
+    "entry_time": "2026-12-18T23:52:21.887856+00:00",
+    "stop_loss_pct": 0.01141,
+    "take_profit_pct": 0.02715,
+    "size_usd": 4991.75,
+    "position_size_pct": 0.0486,
+    "confidence": 0.76,
+    "signals": [
+      "RSI overbought (78.5)",
+      "5d momentum +0.92%",
+      "1d momentum +5.33%",
+      "BB overbought (pct_b=0.90)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "209",
+    "status": "open"
+  },
+  "AVAX-USD": {
+    "id": "AVAX-USD_20261218235221",
+    "asset": "AVAX-USD",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 6.059999942779541,
+    "entry_time": "2026-12-18T23:52:21.888596+00:00",
+    "stop_loss_pct": 0.00917,
+    "take_profit_pct": 0.02182,
+    "size_usd": 997.2,
+    "position_size_pct": 0.0097,
+    "confidence": 0.76,
+    "signals": [
+      "RSI overbought (75.0)",
+      "5d momentum +0.68%",
+      "1d momentum +2.52%",
+      "BB overbought (pct_b=0.89)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "209",
     "status": "open"
   }
 }
