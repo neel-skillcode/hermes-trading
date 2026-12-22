@@ -120,8 +120,8 @@
     "mode": "paper",
     "strategy_version": "206",
     "status": "open",
-    "price_trough": 1.5375699996948242,
-    "trailing_stop_price": 1.549871
+    "price_trough": 1.5356299877166748,
+    "trailing_stop_price": 1.547915
   },
   "USD/CHF": {
     "id": "USD/CHF_20261217101559",
@@ -400,53 +400,6 @@
     "price_peak": 159.19000244140625,
     "trailing_stop_price": 154.734274
   },
-  "ETH-USD": {
-    "id": "ETH-USD_20261221233945",
-    "asset": "ETH-USD",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 1482.239990234375,
-    "entry_time": "2026-12-21T23:39:45.569645+00:00",
-    "stop_loss_pct": 0.00721,
-    "take_profit_pct": 0.01697,
-    "size_usd": 4675.1,
-    "position_size_pct": 0.0454,
-    "confidence": 0.71,
-    "signals": [
-      "RSI oversold (41.4)",
-      "5d momentum +0.62%",
-      "1d momentum -3.77%",
-      "Volume spike 2.2\u00d7"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "210",
-    "status": "open"
-  },
-  "BTC-USD": {
-    "id": "BTC-USD_20261221233945",
-    "asset": "BTC-USD",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 44912.80078125,
-    "entry_time": "2026-12-21T23:39:45.572091+00:00",
-    "stop_loss_pct": 0.00592,
-    "take_profit_pct": 0.01349,
-    "size_usd": 3687.4,
-    "position_size_pct": 0.0358,
-    "confidence": 0.56,
-    "signals": [
-      "RSI oversold (40.0)",
-      "5d momentum +0.30%",
-      "1d momentum -3.21%"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "210",
-    "status": "open"
-  },
   "AUD/JPY": {
     "id": "AUD/JPY_20261221233945",
     "asset": "AUD/JPY",
@@ -463,6 +416,54 @@
       "RSI overbought (69.8)",
       "1d momentum +0.43%",
       "BB overbought (pct_b=0.87)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "210",
+    "status": "open",
+    "price_trough": 104.75299835205078,
+    "trailing_stop_price": 104.962504
+  },
+  "BTC-USD": {
+    "id": "BTC-USD_20261222041231",
+    "asset": "BTC-USD",
+    "trade_type": "swing",
+    "direction": "short",
+    "entry_price": 45765.1796875,
+    "entry_time": "2026-12-22T04:12:31.025311+00:00",
+    "stop_loss_pct": 0.01792,
+    "take_profit_pct": 0.05878,
+    "size_usd": 5523.81,
+    "position_size_pct": 0.0538,
+    "confidence": 0.56,
+    "signals": [
+      "RSI overbought (69.3)",
+      "5d momentum +1.72%",
+      "BB overbought (pct_b=1.09)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "210",
+    "status": "open"
+  },
+  "XRP-USD": {
+    "id": "XRP-USD_20261222041231",
+    "asset": "XRP-USD",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 0.756600022315979,
+    "entry_time": "2026-12-22T04:12:31.027281+00:00",
+    "stop_loss_pct": 0.00569,
+    "take_profit_pct": 0.01297,
+    "size_usd": 3682.54,
+    "position_size_pct": 0.0358,
+    "confidence": 0.56,
+    "signals": [
+      "RSI overbought (60.3)",
+      "5d momentum +0.41%",
+      "1d momentum -1.45%"
     ],
     "news_sentiment": 0.0,
     "news_headlines": [],
