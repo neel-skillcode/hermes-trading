@@ -95,8 +95,8 @@
     "mode": "paper",
     "strategy_version": "206",
     "status": "open",
-    "price_trough": 1.5353100299835205,
-    "trailing_stop_price": 1.547593
+    "price_trough": 1.5347399711608887,
+    "trailing_stop_price": 1.547018
   },
   "USD/CHF": {
     "id": "USD/CHF_20261217101559",
@@ -195,33 +195,8 @@
     "mode": "paper",
     "strategy_version": "209",
     "status": "open",
-    "price_peak": 159.9499969482422,
-    "trailing_stop_price": 155.472997
-  },
-  "BTC-USD": {
-    "id": "BTC-USD_20261222041231",
-    "asset": "BTC-USD",
-    "trade_type": "swing",
-    "direction": "short",
-    "entry_price": 45765.1796875,
-    "entry_time": "2026-12-22T04:12:31.025311+00:00",
-    "stop_loss_pct": 0.01792,
-    "take_profit_pct": 0.05878,
-    "size_usd": 5523.81,
-    "position_size_pct": 0.0538,
-    "confidence": 0.56,
-    "signals": [
-      "RSI overbought (69.3)",
-      "5d momentum +1.72%",
-      "BB overbought (pct_b=1.09)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "210",
-    "status": "open",
-    "price_trough": 44970.05078125,
-    "trailing_stop_price": 45775.914091
+    "price_peak": 160.63999938964844,
+    "trailing_stop_price": 156.143686
   },
   "AUD/JPY": {
     "id": "AUD/JPY_20261222113652",
@@ -246,8 +221,8 @@
     "mode": "paper",
     "strategy_version": "210",
     "status": "open",
-    "price_trough": 105.10099792480469,
-    "trailing_stop_price": 105.941806
+    "price_trough": 105.09700012207031,
+    "trailing_stop_price": 105.937776
   },
   "EUR/AUD": {
     "id": "EUR/AUD_20261222113652",
@@ -274,31 +249,6 @@
     "price_peak": 1.6460800170898438,
     "trailing_stop_price": 1.642788
   },
-  "ETH-USD": {
-    "id": "ETH-USD_20261222113652",
-    "asset": "ETH-USD",
-    "trade_type": "day",
-    "direction": "short",
-    "entry_price": 1475.0899658203125,
-    "entry_time": "2026-12-22T11:36:52.220807+00:00",
-    "stop_loss_pct": 0.00882,
-    "take_profit_pct": 0.0198,
-    "size_usd": 3225.63,
-    "position_size_pct": 0.0314,
-    "confidence": 0.49,
-    "signals": [
-      "5d momentum +1.48%",
-      "1d momentum -1.37%",
-      "Volume spike 2.6\u00d7"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "210",
-    "status": "open",
-    "price_trough": 1459.1800537109375,
-    "trailing_stop_price": 1472.050022
-  },
   "MRVL": {
     "id": "MRVL_20261222181450",
     "asset": "MRVL",
@@ -321,7 +271,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "210",
-    "status": "open"
+    "status": "open",
+    "price_peak": 161.52999877929688,
+    "trailing_stop_price": 159.107049
   },
   "AMD": {
     "id": "AMD_20261222181450",
@@ -345,7 +297,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "210",
-    "status": "open"
+    "status": "open",
+    "price_peak": 475.6400146484375,
+    "trailing_stop_price": 468.505414
   },
   "KLAC": {
     "id": "KLAC_20261222181450",
@@ -369,7 +323,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "210",
-    "status": "open"
+    "status": "open",
+    "price_peak": 138.39500427246094,
+    "trailing_stop_price": 136.319079
   },
   "XLE": {
     "id": "XLE_20261222181450",
@@ -393,7 +349,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "210",
-    "status": "open"
+    "status": "open",
+    "price_peak": 61.45000076293945,
+    "trailing_stop_price": 61.155655
   },
   "LRCX": {
     "id": "LRCX_20261222181450",
@@ -417,7 +375,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "210",
-    "status": "open"
+    "status": "open",
+    "price_peak": 180.0800018310547,
+    "trailing_stop_price": 177.378802
   },
   "IONQ": {
     "id": "IONQ_20261222181450",
@@ -464,6 +424,32 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "210",
+    "status": "open",
+    "price_peak": 167.2899932861328,
+    "trailing_stop_price": 164.989756
+  },
+  "BTC-USD": {
+    "id": "BTC-USD_20261222231152",
+    "asset": "BTC-USD",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 48340.05078125,
+    "entry_time": "2026-12-22T23:11:52.139745+00:00",
+    "stop_loss_pct": 0.01172,
+    "take_profit_pct": 0.0279,
+    "size_usd": 3029.41,
+    "position_size_pct": 0.0295,
+    "confidence": 0.76,
+    "signals": [
+      "RSI overbought (76.5)",
+      "5d momentum +6.82%",
+      "1d momentum +7.43%",
+      "BB overbought (pct_b=1.05)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "211",
     "status": "open"
   }
 }
