@@ -194,60 +194,8 @@
     "mode": "paper",
     "strategy_version": "210",
     "status": "open",
-    "price_trough": 105.04199981689453,
-    "trailing_stop_price": 105.882336
-  },
-  "MRVL": {
-    "id": "MRVL_20261222181450",
-    "asset": "MRVL",
-    "trade_type": "day",
-    "direction": "long",
-    "entry_price": 158.84500122070312,
-    "entry_time": "2026-12-22T18:14:50.021791+00:00",
-    "stop_loss_pct": 0.015,
-    "take_profit_pct": 0.0357,
-    "size_usd": 5014.99,
-    "position_size_pct": 0.0486,
-    "confidence": 0.76,
-    "signals": [
-      "RSI oversold (23.9)",
-      "5d momentum -7.80%",
-      "1d momentum -6.62%",
-      "BB oversold (pct_b=0.02)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "210",
-    "status": "open",
-    "price_peak": 161.53,
-    "trailing_stop_price": 159.10705
-  },
-  "AMD": {
-    "id": "AMD_20261222181450",
-    "asset": "AMD",
-    "trade_type": "day",
-    "direction": "long",
-    "entry_price": 467.32000732421875,
-    "entry_time": "2026-12-22T18:14:50.022801+00:00",
-    "stop_loss_pct": 0.015,
-    "take_profit_pct": 0.0357,
-    "size_usd": 5014.99,
-    "position_size_pct": 0.0486,
-    "confidence": 0.76,
-    "signals": [
-      "RSI oversold (19.2)",
-      "5d momentum -6.58%",
-      "1d momentum -3.94%",
-      "BB oversold (pct_b=0.02)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "210",
-    "status": "open",
-    "price_peak": 475.6400146484375,
-    "trailing_stop_price": 468.505414
+    "price_trough": 104.88500213623047,
+    "trailing_stop_price": 105.724082
   },
   "KLAC": {
     "id": "KLAC_20261222181450",
@@ -272,8 +220,8 @@
     "mode": "paper",
     "strategy_version": "210",
     "status": "open",
-    "price_peak": 138.39500427246094,
-    "trailing_stop_price": 136.319079
+    "price_peak": 140.57000732421875,
+    "trailing_stop_price": 138.461457
   },
   "XLE": {
     "id": "XLE_20261222181450",
@@ -323,8 +271,8 @@
     "mode": "paper",
     "strategy_version": "210",
     "status": "open",
-    "price_peak": 167.29,
-    "trailing_stop_price": 164.989762
+    "price_peak": 167.72000122070312,
+    "trailing_stop_price": 165.413851
   },
   "USD/SEK": {
     "id": "USD/SEK_20261223102808",
@@ -373,7 +321,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "211",
-    "status": "open"
+    "status": "open",
+    "price_peak": 31.209999084472656,
+    "trailing_stop_price": 30.741849
   },
   "LCID": {
     "id": "LCID_20261223172954",
@@ -421,7 +371,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "211",
-    "status": "open"
+    "status": "open",
+    "price_peak": 2.5399999618530273,
+    "trailing_stop_price": 2.5019
   },
   "RXRX": {
     "id": "RXRX_20261223172954",
@@ -445,7 +397,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "211",
-    "status": "open"
+    "status": "open",
+    "price_peak": 2.9000000953674316,
+    "trailing_stop_price": 2.8565
   },
   "MU": {
     "id": "MU_20261223172954",
@@ -464,6 +418,77 @@
       "5d momentum -0.94%",
       "1d momentum -11.40%",
       "Volume spike 3.2\u00d7"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "211",
+    "status": "open"
+  },
+  "ETH-USD": {
+    "id": "ETH-USD_20261223220604",
+    "asset": "ETH-USD",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 1531.1800537109375,
+    "entry_time": "2026-12-23T22:06:04.895344+00:00",
+    "stop_loss_pct": 0.0079,
+    "take_profit_pct": 0.01891,
+    "size_usd": 5203.51,
+    "position_size_pct": 0.0506,
+    "confidence": 0.79,
+    "signals": [
+      "MACD crossover",
+      "5d momentum +1.26%",
+      "1d momentum -2.08%",
+      "BB overbought (pct_b=0.95)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "211",
+    "status": "open"
+  },
+  "DOGE-USD": {
+    "id": "DOGE-USD_20261223220604",
+    "asset": "DOGE-USD",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 0.049720000475645065,
+    "entry_time": "2026-12-23T22:06:04.897096+00:00",
+    "stop_loss_pct": 0.00739,
+    "take_profit_pct": 0.01696,
+    "size_usd": 3886.17,
+    "position_size_pct": 0.0378,
+    "confidence": 0.59,
+    "signals": [
+      "MACD crossover",
+      "5d momentum +1.64%",
+      "1d momentum -3.68%"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "211",
+    "status": "open"
+  },
+  "AVAX-USD": {
+    "id": "AVAX-USD_20261223220604",
+    "asset": "AVAX-USD",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 5.814000129699707,
+    "entry_time": "2026-12-23T22:06:04.898823+00:00",
+    "stop_loss_pct": 0.00802,
+    "take_profit_pct": 0.01909,
+    "size_usd": 1099.86,
+    "position_size_pct": 0.0107,
+    "confidence": 0.76,
+    "signals": [
+      "RSI overbought (66.7)",
+      "5d momentum +1.43%",
+      "1d momentum -1.46%",
+      "BB overbought (pct_b=1.06)"
     ],
     "news_sentiment": 0.0,
     "news_headlines": [],
