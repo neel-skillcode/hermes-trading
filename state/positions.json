@@ -195,7 +195,7 @@
     "mode": "paper",
     "strategy_version": "209",
     "status": "open",
-    "price_peak": 160.63999938964844,
+    "price_peak": 160.64,
     "trailing_stop_price": 156.143686
   },
   "AUD/JPY": {
@@ -221,8 +221,8 @@
     "mode": "paper",
     "strategy_version": "210",
     "status": "open",
-    "price_trough": 105.09700012207031,
-    "trailing_stop_price": 105.937776
+    "price_trough": 105.04199981689453,
+    "trailing_stop_price": 105.882336
   },
   "EUR/AUD": {
     "id": "EUR/AUD_20261222113652",
@@ -272,8 +272,8 @@
     "mode": "paper",
     "strategy_version": "210",
     "status": "open",
-    "price_peak": 161.52999877929688,
-    "trailing_stop_price": 159.107049
+    "price_peak": 161.53,
+    "trailing_stop_price": 159.10705
   },
   "AMD": {
     "id": "AMD_20261222181450",
@@ -425,8 +425,8 @@
     "mode": "paper",
     "strategy_version": "210",
     "status": "open",
-    "price_peak": 167.2899932861328,
-    "trailing_stop_price": 164.989756
+    "price_peak": 167.29,
+    "trailing_stop_price": 164.989762
   },
   "BTC-USD": {
     "id": "BTC-USD_20261222231152",
@@ -445,6 +445,31 @@
       "5d momentum +6.82%",
       "1d momentum +7.43%",
       "BB overbought (pct_b=1.05)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "211",
+    "status": "open",
+    "price_trough": 47178.5703125,
+    "trailing_stop_price": 47731.503157
+  },
+  "USD/SEK": {
+    "id": "USD/SEK_20261223102808",
+    "asset": "USD/SEK",
+    "trade_type": "swing",
+    "direction": "long",
+    "entry_price": 10.497929573059082,
+    "entry_time": "2026-12-23T10:28:08.258484+00:00",
+    "stop_loss_pct": 0.008,
+    "take_profit_pct": 0.02624,
+    "size_usd": 5377.03,
+    "position_size_pct": 0.0524,
+    "confidence": 0.56,
+    "signals": [
+      "RSI oversold (43.5)",
+      "5d momentum -0.41%",
+      "BB oversold (pct_b=0.14)"
     ],
     "news_sentiment": 0.0,
     "news_headlines": [],
