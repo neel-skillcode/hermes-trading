@@ -350,7 +350,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "212",
-    "status": "open"
+    "status": "open",
+    "price_peak": 0.8198999762535095,
+    "trailing_stop_price": 0.811324
   },
   "BTC-USD": {
     "id": "BTC-USD_20261225013031",
@@ -373,7 +375,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "212",
-    "status": "open"
+    "status": "open",
+    "price_peak": 50013.0390625,
+    "trailing_stop_price": 49566.922754
   },
   "ETH-USD": {
     "id": "ETH-USD_20261225013031",
@@ -396,6 +400,57 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "212",
+    "status": "open",
+    "price_peak": 1580.8900146484375,
+    "trailing_stop_price": 1567.578921
+  },
+  "SOL-USD": {
+    "id": "SOL-USD_20261225075946",
+    "asset": "SOL-USD",
+    "trade_type": "day",
+    "direction": "short",
+    "entry_price": 61.970001220703125,
+    "entry_time": "2026-12-25T07:59:46.741711+00:00",
+    "stop_loss_pct": 0.00901,
+    "take_profit_pct": 0.02211,
+    "size_usd": 6002.7,
+    "position_size_pct": 0.0582,
+    "confidence": 0.91,
+    "signals": [
+      "RSI overbought (60.4)",
+      "5d momentum +1.06%",
+      "1d momentum +3.75%",
+      "BB overbought (pct_b=0.91)",
+      "Volume spike 1.5\u00d7"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "213",
+    "status": "open"
+  },
+  "CAD/JPY": {
+    "id": "CAD/JPY_20261225075946",
+    "asset": "CAD/JPY",
+    "trade_type": "day",
+    "direction": "long",
+    "entry_price": 112.31099700927734,
+    "entry_time": "2026-12-25T07:59:46.742911+00:00",
+    "stop_loss_pct": 0.002,
+    "take_profit_pct": 0.00476,
+    "size_usd": 1768.58,
+    "position_size_pct": 0.0172,
+    "confidence": 0.76,
+    "signals": [
+      "RSI oversold (25.3)",
+      "5d momentum -0.48%",
+      "1d momentum -0.41%",
+      "BB oversold (pct_b=-0.41)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "213",
     "status": "open"
   }
 }
