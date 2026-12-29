@@ -70,8 +70,8 @@
     "mode": "paper",
     "strategy_version": "195",
     "status": "open",
-    "price_trough": 1.067121982574463,
-    "trailing_stop_price": 1.075659
+    "price_trough": 1.066894292831421,
+    "trailing_stop_price": 1.075429
   },
   "EUR/CAD": {
     "id": "EUR/CAD_20261217032534",
@@ -245,33 +245,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "214",
-    "status": "open"
-  },
-  "ETH-USD": {
-    "id": "ETH-USD_20261228101518",
-    "asset": "ETH-USD",
-    "trade_type": "day",
-    "direction": "long",
-    "entry_price": 1533.050048828125,
-    "entry_time": "2026-12-28T10:15:18.911698+00:00",
-    "stop_loss_pct": 0.0079,
-    "take_profit_pct": 0.01879,
-    "size_usd": 4253.02,
-    "position_size_pct": 0.0411,
-    "confidence": 0.76,
-    "signals": [
-      "RSI oversold (16.0)",
-      "5d momentum -1.46%",
-      "1d momentum -3.67%",
-      "BB oversold (pct_b=0.14)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "214",
     "status": "open",
-    "price_peak": 1551.1500244140625,
-    "trailing_stop_price": 1538.895939
+    "price_peak": 0.7695000171661377,
+    "trailing_stop_price": 0.763229
   },
   "AUD/JPY": {
     "id": "AUD/JPY_20261228101518",
@@ -437,7 +413,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "215",
-    "status": "open"
+    "status": "open",
+    "price_trough": 33.689998626708984,
+    "trailing_stop_price": 33.928187
   },
   "CVX": {
     "id": "CVX_20261228205101",
@@ -456,6 +434,30 @@
       "5d momentum +0.51%",
       "1d momentum +4.26%",
       "BB overbought (pct_b=0.90)"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "215",
+    "status": "open"
+  },
+  "BTC-USD": {
+    "id": "BTC-USD_20261229031745",
+    "asset": "BTC-USD",
+    "trade_type": "day",
+    "direction": "long",
+    "entry_price": 48872.8515625,
+    "entry_time": "2026-12-29T03:17:45.260667+00:00",
+    "stop_loss_pct": 0.00589,
+    "take_profit_pct": 0.01386,
+    "size_usd": 4301.88,
+    "position_size_pct": 0.0414,
+    "confidence": 0.71,
+    "signals": [
+      "RSI overbought (62.3)",
+      "5d momentum +0.46%",
+      "1d momentum +0.67%",
+      "Volume spike 3.6\u00d7"
     ],
     "news_sentiment": 0.0,
     "news_headlines": [],
