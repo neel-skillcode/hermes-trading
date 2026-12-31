@@ -45,8 +45,8 @@
     "mode": "paper",
     "strategy_version": "186",
     "status": "open",
-    "price_peak": 162.89500427246094,
-    "trailing_stop_price": 161.591844
+    "price_peak": 162.9739990234375,
+    "trailing_stop_price": 161.670207
   },
   "EUR/CAD": {
     "id": "EUR/CAD_20261217032534",
@@ -70,8 +70,8 @@
     "mode": "paper",
     "strategy_version": "206",
     "status": "open",
-    "price_trough": 1.524940013885498,
-    "trailing_stop_price": 1.53714
+    "price_trough": 1.5247000455856323,
+    "trailing_stop_price": 1.536898
   },
   "USD/SEK": {
     "id": "USD/SEK_20261223102808",
@@ -95,8 +95,8 @@
     "mode": "paper",
     "strategy_version": "211",
     "status": "open",
-    "price_peak": 10.634329795837402,
-    "trailing_stop_price": 10.549255
+    "price_peak": 10.64783000946045,
+    "trailing_stop_price": 10.562647
   },
   "AUD/JPY": {
     "id": "AUD/JPY_20261228101518",
@@ -171,29 +171,6 @@
     "strategy_version": "215",
     "status": "open"
   },
-  "EUR/USD": {
-    "id": "EUR/USD_20261229185645",
-    "asset": "EUR/USD",
-    "trade_type": "swing",
-    "direction": "long",
-    "entry_price": 1.0633772611618042,
-    "entry_time": "2026-12-29T18:56:45.452349+00:00",
-    "stop_loss_pct": 0.008,
-    "take_profit_pct": 0.02624,
-    "size_usd": 5544.63,
-    "position_size_pct": 0.0538,
-    "confidence": 0.56,
-    "signals": [
-      "RSI oversold (35.0)",
-      "5d momentum -0.36%",
-      "BB oversold (pct_b=-0.11)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "215",
-    "status": "open"
-  },
   "NVDA": {
     "id": "NVDA_20261230204051",
     "asset": "NVDA",
@@ -217,8 +194,8 @@
     "mode": "paper",
     "strategy_version": "216",
     "status": "open",
-    "price_trough": 134.99000549316406,
-    "trailing_stop_price": 136.042928
+    "price_trough": 134.85000610351562,
+    "trailing_stop_price": 135.901836
   },
   "PLTR": {
     "id": "PLTR_20261230204051",
@@ -293,7 +270,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "216",
-    "status": "open"
+    "status": "open",
+    "price_trough": 69.95999908447266,
+    "trailing_stop_price": 70.613425
   },
   "MU": {
     "id": "MU_20261231161648",
@@ -343,7 +322,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "216",
-    "status": "open"
+    "status": "open",
+    "price_peak": 1326.72998046875,
+    "trailing_stop_price": 1320.428013
   },
   "XLV": {
     "id": "XLV_20261231161648",
@@ -368,32 +349,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "216",
-    "status": "open"
-  },
-  "TLT": {
-    "id": "TLT_20261231161648",
-    "asset": "TLT",
-    "trade_type": "day",
-    "direction": "long",
-    "entry_price": 78.19000244140625,
-    "entry_time": "2026-12-31T16:16:48.238050+00:00",
-    "stop_loss_pct": 0.00272,
-    "take_profit_pct": 0.00668,
-    "size_usd": 488.11,
-    "position_size_pct": 0.0047,
-    "confidence": 0.91,
-    "signals": [
-      "RSI oversold (14.2)",
-      "5d momentum -1.34%",
-      "1d momentum -1.95%",
-      "BB oversold (pct_b=-0.22)",
-      "Volume spike 1.6\u00d7"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "216",
-    "status": "open"
+    "status": "open",
+    "price_peak": 179.66000366210938,
+    "trailing_stop_price": 179.113837
   },
   "DOGE-USD": {
     "id": "DOGE-USD_20261231161648",
@@ -439,7 +397,9 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "216",
-    "status": "open"
+    "status": "open",
+    "price_peak": 290.7799987792969,
+    "trailing_stop_price": 287.994326
   },
   "USO": {
     "id": "USO_20261231161648",
@@ -462,6 +422,32 @@
     "news_headlines": [],
     "mode": "paper",
     "strategy_version": "216",
+    "status": "open",
+    "price_trough": 136.25,
+    "trailing_stop_price": 139.864712
+  },
+  "ETH-USD": {
+    "id": "ETH-USD_20261231215600",
+    "asset": "ETH-USD",
+    "trade_type": "day",
+    "direction": "long",
+    "entry_price": 1593.9300537109375,
+    "entry_time": "2026-12-31T21:56:00.372406+00:00",
+    "stop_loss_pct": 0.00806,
+    "take_profit_pct": 0.01898,
+    "size_usd": 468.41,
+    "position_size_pct": 0.0045,
+    "confidence": 0.71,
+    "signals": [
+      "RSI oversold (27.6)",
+      "5d momentum +0.49%",
+      "1d momentum +1.69%",
+      "Volume spike 5.5\u00d7"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "217",
     "status": "open"
   }
 }
