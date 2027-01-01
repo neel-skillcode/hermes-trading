@@ -3,15 +3,15 @@
   "portfolio_balance": 103952.54,
   "portfolio_peak": 108835.32,
   "portfolio_drawdown_pct": 4.49,
-  "unrealized_pnl_usd": 539.74,
-  "equity_value": 104492.28,
+  "unrealized_pnl_usd": 574.23,
+  "equity_value": 104526.77,
   "open_positions": 18,
   "day_trades_open": 9,
   "swing_trades_open": 9,
   "day_capital_used_usd": 41581.02,
   "swing_capital_used_usd": 46057.57,
   "total_trades": 2494,
-  "last_tick": "2027-01-01T02:22:51.201670+00:00",
+  "last_tick": "2027-01-01T09:57:07.767465+00:00",
   "last_reflection": null,
   "trades_since_last_reflection": 2,
   "universe_scanned": 110,
@@ -68,9 +68,9 @@
       "status": "open",
       "price_peak": 162.9739990234375,
       "trailing_stop_price": 161.670207,
-      "current_price": 162.75,
-      "unrealized_pnl_pct": 0.022363,
-      "unrealized_pnl_usd": 110.81
+      "current_price": 162.550003,
+      "unrealized_pnl_pct": 0.021107,
+      "unrealized_pnl_usd": 104.58
     },
     {
       "id": "EUR/CAD_20261217032534",
@@ -152,9 +152,9 @@
       "status": "open",
       "price_trough": 105.08999633789062,
       "trailing_stop_price": 105.930716,
-      "current_price": 105.388,
-      "unrealized_pnl_pct": 0.003668,
-      "unrealized_pnl_usd": 20.39
+      "current_price": 105.391998,
+      "unrealized_pnl_pct": 0.00363,
+      "unrealized_pnl_usd": 20.18
     },
     {
       "id": "UNG_20261228205101",
@@ -206,9 +206,9 @@
       "mode": "paper",
       "strategy_version": "215",
       "status": "open",
-      "current_price": 1.267716,
-      "unrealized_pnl_pct": -0.004272,
-      "unrealized_pnl_usd": -23.69
+      "current_price": 1.266689,
+      "unrealized_pnl_pct": -0.005079,
+      "unrealized_pnl_usd": -28.16
     },
     {
       "id": "NVDA_20261230204051",
@@ -233,8 +233,8 @@
       "mode": "paper",
       "strategy_version": "216",
       "status": "open",
-      "price_trough": 134.85,
-      "trailing_stop_price": 135.90183,
+      "price_trough": 134.85000610351562,
+      "trailing_stop_price": 135.901836,
       "current_price": 134.779999,
       "unrealized_pnl_pct": 0.01242,
       "unrealized_pnl_usd": 58.46
@@ -377,8 +377,8 @@
       "mode": "paper",
       "strategy_version": "216",
       "status": "open",
-      "price_peak": 1326.73,
-      "trailing_stop_price": 1320.428032,
+      "price_peak": 1326.72998046875,
+      "trailing_stop_price": 1320.428013,
       "current_price": 1326.560059,
       "unrealized_pnl_pct": 0.00185,
       "unrealized_pnl_usd": 11.21
@@ -435,9 +435,11 @@
       "mode": "paper",
       "strategy_version": "216",
       "status": "open",
-      "current_price": 0.04607,
-      "unrealized_pnl_pct": -0.005397,
-      "unrealized_pnl_usd": -30.18
+      "price_peak": 0.04639999940991402,
+      "trailing_stop_price": 0.045268,
+      "current_price": 0.0464,
+      "unrealized_pnl_pct": 0.001727,
+      "unrealized_pnl_usd": 9.66
     },
     {
       "id": "ABBV_20261231161648",
@@ -461,8 +463,8 @@
       "mode": "paper",
       "strategy_version": "216",
       "status": "open",
-      "price_peak": 290.78,
-      "trailing_stop_price": 287.994328,
+      "price_peak": 290.7799987792969,
+      "trailing_stop_price": 287.994326,
       "current_price": 290.670013,
       "unrealized_pnl_pct": 0.0,
       "unrealized_pnl_usd": 0.0
@@ -518,9 +520,11 @@
       "mode": "paper",
       "strategy_version": "217",
       "status": "open",
-      "current_price": 1590.339966,
-      "unrealized_pnl_pct": -0.002252,
-      "unrealized_pnl_usd": -1.06
+      "price_peak": 1609.02001953125,
+      "trailing_stop_price": 1596.051318,
+      "current_price": 1609.280029,
+      "unrealized_pnl_pct": 0.00963,
+      "unrealized_pnl_usd": 4.51
     }
   ],
   "last_candidates": [
@@ -587,6 +591,23 @@
       "bollinger_pct_b": 0.2393,
       "volume_spike": true,
       "volume_spike_ratio": 2.33,
+      "news_sentiment": 0.0,
+      "news_confidence": 0.1,
+      "news_headlines": [],
+      "high_impact_news": false
+    },
+    {
+      "asset": "BTC-USD",
+      "rank_score": 0.5227,
+      "price": 49417.98828125,
+      "rsi": 55.12919920411923,
+      "momentum_5d": 0.0071031351694907496,
+      "momentum_1d": -0.027558718296608848,
+      "macd_crossover": true,
+      "atr_pct": 0.004385659479227144,
+      "bollinger_pct_b": 0.5689,
+      "volume_spike": true,
+      "volume_spike_ratio": 3.05,
       "news_sentiment": 0.0,
       "news_confidence": 0.1,
       "news_headlines": [],
@@ -671,7 +692,7 @@
       "atr_pct": 0.00479052448569421,
       "bollinger_pct_b": 0.1833,
       "volume_spike": true,
-      "volume_spike_ratio": 2.24,
+      "volume_spike_ratio": 2.22,
       "news_sentiment": 0.0,
       "news_confidence": 0.1,
       "news_headlines": [],
@@ -791,23 +812,6 @@
       "bollinger_pct_b": 0.2566,
       "volume_spike": true,
       "volume_spike_ratio": 1.66,
-      "news_sentiment": 0.0,
-      "news_confidence": 0.1,
-      "news_headlines": [],
-      "high_impact_news": false
-    },
-    {
-      "asset": "ETH-USD",
-      "rank_score": 0.4743,
-      "price": 1590.3399658203125,
-      "rsi": 28.835279678164596,
-      "momentum_5d": 0.003312114840928307,
-      "momentum_1d": -0.03047556989973569,
-      "macd_crossover": false,
-      "atr_pct": 0.008596989872029564,
-      "bollinger_pct_b": 0.2836,
-      "volume_spike": true,
-      "volume_spike_ratio": 6.02,
       "news_sentiment": 0.0,
       "news_confidence": 0.1,
       "news_headlines": [],
