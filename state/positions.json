@@ -70,8 +70,8 @@
     "mode": "paper",
     "strategy_version": "206",
     "status": "open",
-    "price_trough": 1.5245000123977661,
-    "trailing_stop_price": 1.536696
+    "price_trough": 1.5242700576782227,
+    "trailing_stop_price": 1.536464
   },
   "USD/SEK": {
     "id": "USD/SEK_20261223102808",
@@ -353,29 +353,6 @@
     "price_peak": 179.66000366210938,
     "trailing_stop_price": 179.113837
   },
-  "DOGE-USD": {
-    "id": "DOGE-USD_20261231161648",
-    "asset": "DOGE-USD",
-    "trade_type": "swing",
-    "direction": "long",
-    "entry_price": 0.04631999880075455,
-    "entry_time": "2026-12-31T16:16:48.239372+00:00",
-    "stop_loss_pct": 0.0244,
-    "take_profit_pct": 0.08004,
-    "size_usd": 5591.14,
-    "position_size_pct": 0.0538,
-    "confidence": 0.56,
-    "signals": [
-      "RSI oversold (23.2)",
-      "5d momentum -3.28%",
-      "BB oversold (pct_b=0.05)"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "216",
-    "status": "open"
-  },
   "ABBV": {
     "id": "ABBV_20261231161648",
     "asset": "ABBV",
@@ -426,32 +403,6 @@
     "price_trough": 136.25,
     "trailing_stop_price": 139.864712
   },
-  "ETH-USD": {
-    "id": "ETH-USD_20261231215600",
-    "asset": "ETH-USD",
-    "trade_type": "day",
-    "direction": "long",
-    "entry_price": 1593.9300537109375,
-    "entry_time": "2026-12-31T21:56:00.372406+00:00",
-    "stop_loss_pct": 0.00806,
-    "take_profit_pct": 0.01898,
-    "size_usd": 468.41,
-    "position_size_pct": 0.0045,
-    "confidence": 0.71,
-    "signals": [
-      "RSI oversold (27.6)",
-      "5d momentum +0.49%",
-      "1d momentum +1.69%",
-      "Volume spike 5.5\u00d7"
-    ],
-    "news_sentiment": 0.0,
-    "news_headlines": [],
-    "mode": "paper",
-    "strategy_version": "217",
-    "status": "open",
-    "price_peak": 1618.0,
-    "trailing_stop_price": 1604.95892
-  },
   "MCD": {
     "id": "MCD_20270101175655",
     "asset": "MCD",
@@ -468,6 +419,32 @@
       "RSI oversold (39.7)",
       "5d momentum +0.67%",
       "Volume spike 2.2\u00d7"
+    ],
+    "news_sentiment": 0.0,
+    "news_headlines": [],
+    "mode": "paper",
+    "strategy_version": "217",
+    "status": "open",
+    "price_peak": 288.54998779296875,
+    "trailing_stop_price": 286.241588
+  },
+  "DOGE-USD": {
+    "id": "DOGE-USD_20270101231543",
+    "asset": "DOGE-USD",
+    "trade_type": "day",
+    "direction": "long",
+    "entry_price": 0.04357000067830086,
+    "entry_time": "2027-01-01T23:15:43.760142+00:00",
+    "stop_loss_pct": 0.01076,
+    "take_profit_pct": 0.02562,
+    "size_usd": 330.56,
+    "position_size_pct": 0.0032,
+    "confidence": 0.76,
+    "signals": [
+      "RSI oversold (16.6)",
+      "5d momentum -5.34%",
+      "1d momentum -5.45%",
+      "BB oversold (pct_b=-0.16)"
     ],
     "news_sentiment": 0.0,
     "news_headlines": [],
